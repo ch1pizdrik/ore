@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /ore/
+Allow: /ore/css/
+Allow: /ore/js/
+Allow: /ore/fonts/
+Allow: /ore/images/
+Disallow: /ore/stella-orre-doc/
+Disallow: /ore/*?*
+Sitemap: https://ch1pizdrik.github.io/ore/sitemap.xml
+
