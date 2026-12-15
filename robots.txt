@@ -7,4 +7,5 @@ Allow: /ore/images/
 Disallow: /ore/stella-orre-doc/
 Disallow: /ore/*?*
 Sitemap: https://ch1pizdrik.github.io/ore/sitemap.xml
+Sitemap: https://ch1pizdrik.github.io/ore/sitemapimages.xml
 
