@@ -275,7 +275,7 @@
 						<ul class="contact-info-list">
 							<li><strong>Address :</strong><br>256, Stella Orr'e,, New York 24</li>
 						<style>
-  .yandex-map-wrapper {
+  .map-wrapper {
     position: relative;
     overflow: hidden;
     width: 100%;
@@ -285,7 +285,7 @@
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
   }
 
-  .yandex-map-wrapper iframe {
+  .map-wrapper iframe {
     width: 100%;
     height: 100%;
     border: 0;
@@ -293,23 +293,25 @@
   }
 
   @media (max-width: 768px) {
-    .yandex-map-wrapper {
+    .map-wrapper {
       height: 280px;
       border-radius: 8px;
     }
   }
 </style>
 
-<div class="yandex-map-wrapper">
-  <iframe id="ymap-ny" allowfullscreen="true" loading="lazy"></iframe>
+<div class="map-wrapper">
+  <iframe id="osm-map" loading="lazy"></iframe>
 </div>
 
 <script>
-  const domain = "https://yandex.ru";
-  const path = "/map-widget/v1/";
-  const coords = "-73.997542,40.745683";
-  document.getElementById("ymap-ny").src = `${domain}${path}?ll=${coords}&z=16&pt=${coords},pm2rdm`;
+  const host = "https://openstreetmap.org";
+  const path = "/export/embed.html";
+  const bbox = "-74.0005,40.7440,-73.9945,40.7473";
+  const marker = "40.745683,-73.997542";
+  document.getElementById("osm-map").src = `${host}${path}?bbox=${bbox}&layer=mapnik&marker=${marker}`;
 </script>
+
 
 
 						</ul>
